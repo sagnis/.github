@@ -1,10 +1,12 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sagnis/sagnis-dev/main/branding/svg/sagnis-logo-white.svg">
-    <img src="https://raw.githubusercontent.com/sagnis/sagnis-dev/main/branding/svg/sagnis-logo.svg" alt="Sagnis" width="220">
-  </picture>
-  <h3>An enhancement layer on top of WordPress Core</h3>
-  <p>Packaged as a complete, WordPress-compatible release · Open source under GPL-2.0-or-later</p>
+
+![Sagnis](https://raw.githubusercontent.com/sagnis/sagnis-dev/main/branding/svg/sagnis-logo.svg#gh-light-mode-only)
+![Sagnis](https://raw.githubusercontent.com/sagnis/sagnis-dev/main/branding/svg/sagnis-logo-white.svg#gh-dark-mode-only)
+
+### An enhancement layer on top of WordPress Core
+
+Packaged as a complete, WordPress-compatible release · Open source under GPL-2.0-or-later
+
 </div>
 
 ---
